@@ -1,14 +1,55 @@
+<!-- Title: "Advance HTML: Design a Webpage 
+containing some equations, marquee, audio, Youtube video as frame, pdf as frame, etc." -->
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Md. Amir Hamza IT-22046</title>
+    <title>Md. Amir Hamza-IT22046</title>
+    <link rel = "stylesheet" href="style.css">
 </head>
 <body>
-    <h1>This is a Demo Website</h1>
-    <p>which is live by the way</p>
+    <div>
+        <h2>Equations</h2>
+        <ul>
+            <li>(a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup></li>
+            <li>(a - b)<sup>3</sup> = a <sup>3</sup> + 3a<sup>2</sup>b + 3ab<sup>2</sup> + b<sup>3</sup></li>
+            <li>x = (-b &plusmn; √(b<sup>2</sup> - 4ac)) / (2a)</li>
+            <li>PH<sub>7</sub></li>
+        </ul>
+    </div>
+    
+    <div>
+        <h2>Marquee</h2>
+        <marquee behavior="" direction="">Hello there! I am a marquee tag</marquee>
+    </div>
 
-    <p>This paragraph is checking the editing source in VS code taking effect on live web!</p>
+    <div>
+        <h2>Audio</h2>
+        <audio controls preload="metadata">
+            <source src="audio/error.mp3" type="audio/mpeg">
+        </audio>
+
+        <audio controls preload>
+            <source src="audio/fbi-open-up-button-1736313719551.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div>
+        <h2>Youtube Video as frame</h2>
+        <iframe width="560" height="315"
+            src = "https://www.youtube.com/embed/gJrjgg1KVL4?start=1901"
+            title="youtube video"
+            ></iframe>
+    </div>
+
+
+    <div>
+        <h2>PDF as frame</h2>
+        <embed src="pdfs/FinalProposal.pdf" type="application/pdf" width="20%" height="400">
+    </div>
+
 </body>
-</html></h1>
+
+</html>
